@@ -1,13 +1,35 @@
 # Configuring
 
-> Consider using the [Toaster Oven](https://toaster.badgercode.co.uk/) to easily configure your protogen!
+## Configuration Editor
+Consider using the [Toaster Oven](https://toaster.badgercode.co.uk/) to easily configure your protogen!
 
-The configuration can be found in `ToasterOS/Config.h` <br>
-This file includes configuration for the face LEDs, the side lights, boop sensor and more.
+
+## Config files
+
+- The configuration can be found in `ToasterOS/Config.h`
+  - This file includes configuration for the face LEDs, the side lights, boop sensor and more.
+- The faces can be foudn in `ToasterOS/Protogen_Faces.h`
 
 There are some examples below for different setups.
 
 <br>
+
+### Debugging issues with the face config
+
+If the face isn't rendering properly, there are some steps you can take
+
+1. In `ToasterOS/Config.h`, set `DEBUG_MODE` to 3
+    - This will render 7s to every LED panel
+2. If one of the panels is displaying the 7 the wrong way or upside down, update the config
+    - In `ToasterOS/Config.h` under `FaceConfig`
+    - Find the right panel (see the diagrams above)
+    - If the 7 is facing the wrong way, change the `FlipX` value
+    - If the 7 is upside down, change the `FlipY` value
+3. In `ToasterOS/Config.h`, set `DEBUG_MODE` back to 0
+4. If the face still looks wrong, check that you have added the panels to the config in the right order
+    - They should be added in the same order they are wired
+
+<br><br>
 
 # Example: Single connection for all LED panels
 
