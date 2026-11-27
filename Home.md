@@ -5,5 +5,5 @@ Please check the guides in the sidebar.
 
 ---
 
-For installation instructions, please follow the [guide in the readme](https://github.com/BadgerCode/ProtosoftToasterOS#setup).
+For setup instructions and other guides, see the [Toaster Oven Guides](https://toaster.badgercode.co.uk/guides).
 
